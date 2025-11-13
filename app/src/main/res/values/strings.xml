@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ToDo</string>
+    <string name="task_details_title">Task Details</string>
+    <string name="create_task_title">New Task</string>
+    <string name="edit_task_title">Edit Task</string>
+    <string name="hint_task_title">Task title</string>
+    <string name="label_deadline">Select deadline</string>
+    <string name="hint_task_description">Description</string>
+    <string name="label_choose_color">Choose a color</string>
+    <string name="label_task_image">Task image</string>
+    <string name="action_pick_image">Gallery</string>
+    <string name="action_capture_image">Camera</string>
+    <string name="action_remove_image">Remove</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_update">Update</string>
+    <string name="action_undo">Undo</string>
+    <string name="content_back">Navigate back</string>
+    <string name="content_color_red">Red priority</string>
+    <string name="content_color_yellow">Yellow priority</string>
+    <string name="content_color_blue">Blue priority</string>
+    <string name="content_color_default">Neutral priority</string>
+    <string name="content_task_image">Task image preview</string>
+    <string name="task_title_required">Title cannot be empty</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="camera_permission_denied">Camera permission is required to capture images</string>
+    <string name="image_load_error">Unable to load image from gallery</string>
+    <string name="image_permission_error">We lost access to this image. Please pick it again.</string>
+</resources>
